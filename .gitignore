@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Databricks secrets
+Token.txt
+ServerHostName.txt
+HTTPPath.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
